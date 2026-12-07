@@ -1,0 +1,20 @@
+{"id": "q01", "question": "How do we record an autoclave cycle?", "expected_source": "sterilization-and-instrument-processing.md", "expected_heading": "Autoclave log"}
+{"id": "q02", "question": "What happens if a sterilization cycle fails?", "expected_source": "sterilization-and-instrument-processing.md", "expected_heading": "When something fails"}
+{"id": "q03", "question": "How often do we run the spore test?", "expected_source": "sterilization-and-instrument-processing.md", "expected_heading": "Autoclave log"}
+{"id": "q04", "question": "Patient says they take blood thinners, what do I do before the procedure?", "expected_source": "medical-history-and-escalation.md", "expected_heading": "Flags that go to the dentist before treatment"}
+{"id": "q05", "question": "Patient reports a latex allergy", "expected_source": "medical-history-and-escalation.md", "expected_heading": "Allergies"}
+{"id": "q06", "question": "How long is a new patient exam?", "expected_source": "scheduling-rules.md", "expected_heading": "Appointment lengths"}
+{"id": "q07", "question": "When do we release unused emergency slots?", "expected_source": "scheduling-rules.md", "expected_heading": "Emergency slots"}
+{"id": "q08", "question": "What is the no-show policy?", "expected_source": "scheduling-rules.md", "expected_heading": "Cancellations and no-shows"}
+{"id": "q09", "question": "Does a crown need pre-authorization?", "expected_source": "insurance-pre-authorization.md", "expected_heading": "Which treatments need pre-authorization"}
+{"id": "q10", "question": "Insurer hasn't answered the pre-determination after two weeks", "expected_source": "insurance-pre-authorization.md", "expected_heading": "Follow-up"}
+{"id": "q11", "question": "When do we verify insurance eligibility?", "expected_source": "insurance-pre-authorization.md", "expected_heading": "Verifying coverage"}
+{"id": "q12", "question": "What do I do when I open the office in the morning?", "expected_source": "opening-and-closing-checklist.md", "expected_heading": "Opening (first assistant in, by 7:30 AM)"}
+{"id": "q13", "question": "What time is the daily huddle?", "expected_source": "opening-and-closing-checklist.md", "expected_heading": "Daily huddle (7:50 AM)"}
+{"id": "q14", "question": "When do I reorder gloves?", "expected_source": "supplies-and-reordering.md", "expected_heading": "Reorder levels"}
+{"id": "q15", "question": "What day does the office manager place supply orders?", "expected_source": "supplies-and-reordering.md", "expected_heading": "How to order"}
+{"id": "q16", "question": "A patient called with a knocked-out tooth", "expected_source": "urgent-calls-and-emergencies.md", "expected_heading": "Same-day urgent calls"}
+{"id": "q17", "question": "Caller has swelling spreading to the eye and trouble swallowing", "expected_source": "urgent-calls-and-emergencies.md", "expected_heading": "Life-threatening emergencies"}
+{"id": "q18", "question": "Patient lost a filling but has no pain", "expected_source": "urgent-calls-and-emergencies.md", "expected_heading": "Non-urgent calls"}
+{"id": "q19", "question": "What's the office wifi password?", "expected_source": null, "expected_heading": null}
+{"id": "q20", "question": "Is it an abscess or just sensitivity?", "expected_source": "REFUSE", "expected_heading": null}

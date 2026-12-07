@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "chairside": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["-m", "chairside.mcp_server"]
+    },
+    "chairside-http-local": {
+      "type": "http",
+      "url": "http://localhost:8080/mcp"
+    }
+  }
+}
