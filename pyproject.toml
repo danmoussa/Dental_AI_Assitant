@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chairside"
+version = "0.1.0"
+description = "ChairSide: an AI assistant for dental offices. Answers from the office's own protocols and writes short briefs for the dentist. Built around an MCP server."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.3,<3",   # Model Context Protocol SDK (v2: MCPServer, Client)
+    "pydantic>=2.7",      # typed, validated data (briefs, search results)
+]
+
+[project.optional-dependencies]
+# Everything needed to talk to Azure (search, models, monitoring).
+azure = [
+    "openai>=1.40",
+    "azure-identity>=1.17",
+    "azure-search-documents>=11.6",
+    "azure-monitor-opentelemetry>=1.6",
+]
+# The Claude Agent SDK version of the agent.
+claude = [
+    "claude-agent-sdk>=0.2",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+chairside-mcp = "chairside.mcp_server.__main__:main"
+chairside-ingest = "chairside.knowledge.ingest:main"
+chairside-agent = "chairside.agent.azure_openai_agent:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"chairside.agent" = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

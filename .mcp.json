@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chairside": {
+      "command": ".venv/bin/python",
+      "args": ["-m", "chairside.mcp_server"]
+    }
+  }
+}
